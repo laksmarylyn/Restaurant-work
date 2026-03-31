@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF">
+    <meta name="viewport" content="width=device-width,initial-scaie=1.0">
+    <title>Returant Bites</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: bisque;
+        }
+
+        header {
+            background-color: bisque;
+            color: brown;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            padding: 50px;
+        }
+
+        h2 {
+            color: bisque;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #333;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .menu-image img {
+            width: 700px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 80px;
+            margin-right: 60px;
+            vertical-align: middle;
+            padding: 20px;
+        }
+
+        form {
+            background-color: bisque;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: aqua;
+        }
+
+        footer {
+            background-color: bisque;
+            color: aqua;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .drinks-list img {
+            width: 500px;
+            height: 350px;
+            object-fit: cover;
+            margin-right: 40px;
+            vertical-align: middle;
+            border-radius: 30px;
+        }
+
+        .drinks-item {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <!-- About the Restaurant -->
+        <h1>Restaurant Bites</h1>
+        <p>Welcome to restaurant bites a home of quality and freshness,enjoy the taste</p>
+    </header>
+    <section>
+        <!-- Days and time of operation -->
+        <h2>Operating hours</h2>
+        <p>opening hours:8:00am to 11:00pm</p>
+        <p>oenening days:Monday to Sunday</p>
+        <p>address:we are located at kitetika along Gayaza road plot number 24</p>
+        <p>visit our google page: <a href="http://www.google.com"target="_blank">click here</a></p>
+    </section>
+
+    <section>
+
+        <h2>photos</h2>
+        <div class="drinks-list"><img src="pexels-timur-weber-8679428.jpg">
+
+        </div>
+        <!-- List of Drinks -->
+        <h2>Drinks</h2>
+<ul>
+    <li>soda</li>
+    <li>passion fruit juice</li>
+    <li>strawberry mojito</li>
+    <li>coffe</li>
+    <li>liquor</li>
+</ul>
+<!-- List of food prepared -->
+<h2>Dishes prepared</h2>
+<h2>photos</h2>
+<div class="dishes prepared"><img src="pexels-polina-tankilevitch-4109136.jpg"></div>
+<ul>
+    <li>Pizza</li>
+    <li>Beef</li>
+    <li>Burger</li>
+    <li>Chicken</li>
+    <li>Grilled Fish</li>
+</ul>
+  
+<!-- table for items  -->
+<table>
+    <tr>
+        <th>Food Items</th>
+        <th>Price (UGX)</th>
+        <th>Availability</th>
+    </tr>
+    <tr>
+        <th>Pizza</th>
+        <th>20000</th>
+        <th>Ready</th>
+    </tr>
+    <tr>
+        <th>Beef</th>
+        <th>25000</th>
+        <th>Available</th>
+    </tr>
+    <tr>
+        <th>Burger</th>
+        <th>15000</th>
+        <th>Available</th>
+    </tr>
+    <tr>
+        <th>Chicken</th>
+        <th>30000</th>
+        <th>Available</th>
+    </tr>
+    <tr>
+        <th>Grilled Fish</th>
+        <th>20000</th>
+        <th>Available</th>
+    </tr>
+</table>
+    </section>
+
+    <section>
+        <!-- order section -->
+        <h2>Order now</h2>
+        <form>
+            <label>Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="text" required>
+
+            <label>Phone Number</label>
+            <input type="text" required>
+
+            <label>Order selection</label>
+            <section>
+                <option>Grilled Fish</option>
+                <option>Pizza</option>
+                <option>Chicken</option>
+                <option>Beef</option>
+                <option>Burger</option>
+            </section>
+            <label>Message</label>
+            <textarea rows="4" placeholder="Additional instructions...."></textarea>
+
+            <button type="submit">submit Order</button>
+        </form>
+    </section>
+</body>
